@@ -7,8 +7,9 @@
 # ⚠ config.yaml contient des secrets : ne pas le partager ni le versionner
 #   (il est dans .gitignore). N'écrivez jamais de vraie clé dans ce fichier modèle.
 #
-# Alternative (CI, conteneur) : variables d'environnement SHODAN_API_KEY et
-# NVD_API_KEY. Elles sont prioritaires sur ce fichier.
+# Alternative (CI, conteneur, dossier partagé de VM) : variables d'environnement
+# SHODAN_API_KEY, NVD_API_KEY et RANSOMWARE_LIVE_API_KEY. Elles sont prioritaires
+# sur ce fichier.
 #
 # Une clé laissée vide ("") est considérée comme absente.
 # =============================================================================
@@ -23,3 +24,9 @@ api_keys:
   # 127 CVE) ; avec une clé : ~0,7 s par CVE.
   # Demande gratuite : https://nvd.nist.gov/developers/request-an-api-key
   nvd: ""
+
+  # Ransomware.live (API PRO) — base locale des revendications de ransomware
+  # (C0_cti_sync.py). Utilisée hors ligne ensuite : revendications visant le
+  # domaine (D1.3) et contexte secteur / zone (D3). Vide : brique CTI inactive.
+  ransomware_live: ""
+  
