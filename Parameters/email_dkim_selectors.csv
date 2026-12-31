@@ -1,0 +1,31 @@
+Sélecteur;Service
+selector1;Microsoft 365
+selector2;Microsoft 365
+google;Google Workspace
+default;Générique
+dkim;Générique
+mail;Générique
+s1;SendGrid / générique
+s2;SendGrid / générique
+k1;Mailchimp / Mandrill
+k2;Mailchimp / Mandrill
+k3;Mailchimp / Mandrill
+mandrill;Mandrill
+mailjet;Mailjet
+smtp;Générique
+key1;Générique
+key2;Générique
+sig1;iCloud
+zoho;Zoho Mail
+protonmail;Proton Mail
+protonmail2;Proton Mail
+protonmail3;Proton Mail
+fm1;Fastmail
+fm2;Fastmail
+fm3;Fastmail
+mxvault;Générique
+dk;Générique
+everlytickey1;Everlytic
+everlytickey2;Everlytic
+sendinblue;Brevo
+mail-dkim;Générique

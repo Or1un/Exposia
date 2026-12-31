@@ -1,0 +1,13 @@
+taille;scenario;aro_min;aro_mode;aro_max;origine;origine_EN
+TPE;ransomware;0.01;0.03;0.06;convention (répartition : Verizon DBIR);convention (distribution: Verizon DBIR)
+TPE;data_breach;0.02;0.05;0.10;convention (répartition : Verizon DBIR);convention (distribution: Verizon DBIR)
+TPE;outage;0.03;0.08;0.15;convention (répartition : Verizon DBIR);convention (distribution: Verizon DBIR)
+PME;ransomware;0.02;0.05;0.10;convention (répartition : Verizon DBIR);convention (distribution: Verizon DBIR)
+PME;data_breach;0.03;0.08;0.15;convention (répartition : Verizon DBIR);convention (distribution: Verizon DBIR)
+PME;outage;0.05;0.12;0.25;convention (répartition : Verizon DBIR);convention (distribution: Verizon DBIR)
+ETI;ransomware;0.04;0.09;0.18;convention (appui : baromètre CESIN, répartition : Verizon DBIR);convention (support: CESIN barometer, distribution: Verizon DBIR)
+ETI;data_breach;0.05;0.12;0.22;convention (appui : baromètre CESIN, répartition : Verizon DBIR);convention (support: CESIN barometer, distribution: Verizon DBIR)
+ETI;outage;0.08;0.18;0.30;convention (appui : baromètre CESIN, répartition : Verizon DBIR);convention (support: CESIN barometer, distribution: Verizon DBIR)
+Grande;ransomware;0.06;0.14;0.25;convention (appui : baromètre CESIN, répartition : Verizon DBIR);convention (support: CESIN barometer, distribution: Verizon DBIR)
+Grande;data_breach;0.08;0.18;0.30;convention (appui : baromètre CESIN, répartition : Verizon DBIR);convention (support: CESIN barometer, distribution: Verizon DBIR)
+Grande;outage;0.12;0.25;0.40;convention (appui : baromètre CESIN, répartition : Verizon DBIR);convention (support: CESIN barometer, distribution: Verizon DBIR)

@@ -1,0 +1,9 @@
+Fournisseur;SPF;RUA;DKIM
+Brevo;spf.brevo.com,spf.sendinblue.com,sendinblue.com,brevo.com;dmarc.brevo.com,sendinblue.com;brevo1,brevo2,sendinblue
+Mailchimp / Mandrill;servers.mcsv.net,spf.mandrillapp.com,mandrillapp.com;;mte1,mte2
+SendGrid;sendgrid.net;;smtpapi
+Mailjet;spf.mailjet.com,mailjet.com;dmarc.mailjet.com;mailjet
+Postmark;spf.mtasv.net,mtasv.net;dmarc.postmarkapp.com;pm-bounces
+Zoho;zoho.com,zoho.eu,zohomail.com;;zmail
+Amazon SES;amazonses.com;;amazonses
+SparkPost;sparkpostmail.com;;scph0122,scph1222

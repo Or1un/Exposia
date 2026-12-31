@@ -1,0 +1,63 @@
+Référentiel;Code;Libellé;Libellé_EN
+NIS2;a;Analyse des risques et politiques de sécurité des systèmes d'information;Risk analysis and information system security policies
+NIS2;b;Gestion des incidents;Incident handling
+NIS2;c;Continuité d'activité : sauvegardes, reprise après sinistre, gestion de crise;Business continuity: backups, disaster recovery, crisis management
+NIS2;d;Sécurité de la chaîne d'approvisionnement;Supply chain security
+NIS2;e;Sécurité de l'acquisition, du développement et de la maintenance, dont gestion des vulnérabilités;Security in acquisition, development and maintenance, including vulnerability handling
+NIS2;f;Évaluation de l'efficacité des mesures;Assessing the effectiveness of measures
+NIS2;g;Cyberhygiène de base et formation;Basic cyber hygiene and training
+NIS2;h;Cryptographie et chiffrement;Cryptography and encryption
+NIS2;i;Sécurité des ressources humaines, contrôle d'accès et gestion des actifs;Human resources security, access control and asset management
+NIS2;j;Authentification multifacteur et communications sécurisées;Multi-factor authentication and secured communications
+ISO27001;5.5;Relations avec les autorités;Relations with authorities
+ISO27001;5.7;Veille sur les menaces;Threat intelligence
+ISO27001;5.9;Inventaire des actifs;Asset inventory
+ISO27001;5.12;Classification de l'information;Information classification
+ISO27001;5.13;Marquage de l'information;Information labelling
+ISO27001;5.14;Échanges d'information;Information exchange
+ISO27001;5.15;Règles de contrôle d'accès;Access control rules
+ISO27001;5.16;Cycle de vie des identités;Identity lifecycle
+ISO27001;5.17;Secrets d'authentification;Authentication secrets
+ISO27001;5.18;Gestion des droits d'accès;Access rights management
+ISO27001;5.21;Chaîne d'approvisionnement numérique;Digital supply chain
+ISO27001;5.24;Préparation à la gestion des incidents;Incident management preparation
+ISO27001;5.25;Qualification des événements;Event qualification
+ISO27001;5.26;Traitement des incidents;Incident response
+ISO27001;5.29;Sécurité en situation de crise;Security during disruption
+ISO27001;5.30;Continuité informatique;ICT continuity
+ISO27001;5.33;Protection des enregistrements;Records protection
+ISO27001;5.34;Données personnelles;Personal data
+ISO27001;5.36;Vérification de la conformité interne;Internal compliance checks
+ISO27001;6.3;Sensibilisation et formation;Awareness and training
+ISO27001;6.7;Travail à distance;Remote working
+ISO27001;8.1;Postes utilisateurs;User endpoints
+ISO27001;8.2;Accès à privilèges;Privileged access
+ISO27001;8.3;Restriction d'accès à l'information;Information access restriction
+ISO27001;8.4;Accès au code source;Source code access
+ISO27001;8.5;Authentification;Authentication
+ISO27001;8.6;Capacité des ressources;Resource capacity
+ISO27001;8.7;Logiciels malveillants;Malware
+ISO27001;8.8;Vulnérabilités techniques;Technical vulnerabilities
+ISO27001;8.9;Configuration;Configuration
+ISO27001;8.11;Masquage des données;Data masking
+ISO27001;8.12;Fuite de données;Data leakage
+ISO27001;8.13;Sauvegardes;Backups
+ISO27001;8.14;Redondance;Redundancy
+ISO27001;8.15;Journalisation;Logging
+ISO27001;8.16;Surveillance;Monitoring
+ISO27001;8.17;Synchronisation des horloges;Clock synchronisation
+ISO27001;8.18;Outils à privilèges;Privileged utilities
+ISO27001;8.19;Installation de logiciels;Software installation
+ISO27001;8.20;Sécurité des réseaux;Network security
+ISO27001;8.21;Services réseau;Network services
+ISO27001;8.22;Cloisonnement réseau;Network segregation
+ISO27001;8.24;Cryptographie;Cryptography
+ISO27001;8.25;Développement sécurisé;Secure development lifecycle
+ISO27001;8.26;Exigences de sécurité applicatives;Application security requirements
+ISO27001;8.27;Architecture sécurisée;Secure architecture
+ISO27001;8.28;Codage sécurisé;Secure coding
+ISO27001;8.29;Tests de sécurité;Security testing
+ISO27001;8.32;Gestion des changements;Change management
+ISO27001;5.19;Sécurité des relations avec les fournisseurs;Supplier relationship security
+ISO27001;5.20;Sécurité dans les contrats fournisseurs;Security in supplier agreements
+ISO27001;5.23;Sécurité des services en nuage;Cloud service security

@@ -1,0 +1,7 @@
+levier;efficacite;min;mode;max;origine
+aro;Faible;0.05;0.10;0.15;convention (jugement d'expert)
+aro;Moyenne;0.15;0.25;0.35;convention (jugement d'expert)
+aro;Élevée;0.30;0.45;0.60;convention (jugement d'expert)
+impact;Faible;0.15;0.25;0.35;convention (jugement d'expert)
+impact;Moyenne;0.30;0.40;0.50;convention (jugement d'expert)
+impact;Élevée;0.45;0.55;0.65;convention (jugement d'expert)

@@ -1,0 +1,11 @@
+secteur;reference;base_jours;dep_si_min;dep_si_mode;dep_si_max;facteur_donnees;arret_ransom_min;arret_ransom_mode;arret_ransom_max;arret_indispo_min;arret_indispo_mode;arret_indispo_max;origine;origine_EN
+Finance;ca;365;0.70;0.85;0.95;1.5;2;5;12;0.25;1;3;convention (proposition);convention (proposal)
+Santé;ca;365;0.60;0.75;0.90;1.6;4;10;21;0.5;2;5;convention (proposition);convention (proposal)
+E-commerce;ca;365;0.65;0.80;0.95;1.2;2;6;14;0.25;1;3;convention (proposition);convention (proposal)
+Industrie;ca;250;0.40;0.60;0.80;1.0;5;12;25;0.5;2;6;convention (proposition);convention (proposal)
+Gouvernement;budget;250;0.50;0.65;0.80;1.3;5;14;30;0.5;2;5;convention (proposition, secteur public);convention (proposal, public sector)
+Énergie;ca;365;0.40;0.60;0.80;1.1;5;12;25;0.5;2;6;convention (analogie Industrie, base 365 jours) - à valider;convention (analogy with Industry, 365-day basis) - to be validated
+Défense;budget;250;0.50;0.70;0.85;1.6;5;14;30;0.5;2;5;convention (analogie Gouvernement, données très sensibles) - à valider;convention (analogy with Government, highly sensitive data) - to be validated
+Éducation;budget;250;0.30;0.45;0.65;1.2;5;14;30;0.5;2;5;convention (analogie Gouvernement, dépendance plus faible) - à valider;convention (analogy with Government, lower dependency) - to be validated
+Télécoms;ca;365;0.70;0.85;0.95;1.2;2;5;12;0.25;1;3;convention (analogie Finance) - à valider;convention (analogy with Finance) - to be validated
+Transport;ca;365;0.50;0.70;0.85;1.0;3;8;18;0.5;1.5;4;convention (analogie Industrie / E-commerce) - à valider;convention (analogy with Industry / E-commerce) - to be validated

@@ -1,0 +1,13 @@
+classe;taille;min;mode;max;origine
+Faible;TPE;0;500;1500;convention
+Faible;PME;500;2000;5000;convention
+Faible;ETI;2000;8000;20000;convention
+Faible;Grande;5000;25000;60000;convention
+Moyen;TPE;1000;3000;8000;convention
+Moyen;PME;5000;15000;40000;convention
+Moyen;ETI;20000;60000;150000;convention
+Moyen;Grande;60000;200000;500000;convention
+Élevé;TPE;5000;12000;25000;convention
+Élevé;PME;20000;50000;120000;convention
+Élevé;ETI;80000;250000;600000;convention
+Élevé;Grande;300000;1000000;2500000;convention

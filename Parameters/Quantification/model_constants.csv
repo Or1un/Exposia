@@ -1,0 +1,9 @@
+nom;valeur;description;origine
+aro_cap;0.90;plafond de la fréquence annuelle d'un scénario;convention
+double_extortion_share;0.6;part conventionnelle des coûts liés aux données retenue pour un rançongiciel (double extorsion);convention (les sites de fuite ne permettent pas de la mesurer)
+detective_factor;0.5;part de l'effet d'une mesure curative de même efficacité retenue pour une mesure détective;convention
+multiplier_low;0.8;multiplicateur de fréquence pour un indice de surface technique Low;convention
+multiplier_medium;1.0;multiplicateur de fréquence pour un indice de surface technique Medium;convention
+multiplier_high;1.3;multiplicateur de fréquence pour un indice de surface technique High;convention
+multiplier_critical;1.6;multiplicateur de fréquence pour un indice de surface technique Critical;convention
+cost_years;3;durée d'étalement du coût de mise en œuvre d'une mesure (acs_costs.csv) pour le comparer à une perte annuelle;convention (amortissement usuel sur 3 ans)

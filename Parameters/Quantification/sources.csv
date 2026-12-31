@@ -1,0 +1,8 @@
+id;titre;editeur;annee;perimetre;usage
+cesin;Baromètre de la cybersécurité des entreprises;CESIN;annuel;membres du CESIN, surtout grandes entreprises françaises;appui des taux de base des ETI et grandes organisations
+dbir;Data Breach Investigations Report;Verizon;annuel;incidents et fuites analysés, monde;répartition relative des scénarios (pas de fréquence par organisation)
+ibm_codb;Cost of a Data Breach Report;IBM / Ponemon Institute;annuel;organisations touchées, monde, plutôt grandes;ordres de grandeur des coûts de reprise, de notification et de réponse (perte d'activité exclue)
+anssi;Panorama de la cybermenace;ANSSI;annuel;incidents traités en France;contexte français, typologie des incidents
+reco_2003_361;Recommandation 2003/361/CE concernant la définition des micro, petites et moyennes entreprises;Commission européenne;2003;Union européenne;bornes de chiffre d'affaires TPE et PME
+decret_2008_1354;Décret n° 2008-1354 relatif aux critères de détermination de la catégorie d'entreprise;République française;2008;France;bornes de chiffre d'affaires ETI et grande entreprise
+convention;Convention Exposia;Exposia;2026;-;valeur fixée par jugement d'expert, ajustable dans le fichier

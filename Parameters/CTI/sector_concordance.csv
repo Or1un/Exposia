@@ -1,0 +1,11 @@
+Secteur;Secteur_CTI;Qualité;Ajustement
+Finance;Financial Services;exacte;oui
+Santé;Healthcare;exacte;oui
+Éducation;Education;exacte;oui
+Transport;Transportation;exacte;oui
+Énergie;Energy & Utilities;exacte;oui
+Industrie;Manufacturing;exacte;oui
+Gouvernement;Government & Defense;partagée;oui
+Défense;Government & Defense;partagée;oui
+E-commerce;Retail & E-Commerce;approchée;oui
+Télécoms;Technology;approchée;non
