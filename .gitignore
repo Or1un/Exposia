@@ -27,6 +27,7 @@ results_ips_only.csv
 resultats_shodan.csv
 cve_identifies.csv
 cve_details.csv
+email_auth.json
 
 # --- Python ------------------------------------------------------------------
 __pycache__/
@@ -37,7 +38,6 @@ venv/
 env/
 build/
 dist/
-.pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
@@ -50,3 +50,9 @@ htmlcov/
 *~
 .DS_Store
 Thumbs.db
+
+# --- Base CTI ransomware (C0_cti_sync.py) : données tierces, jamais versionnées ---
+Parameters/CTI/*.sqlite
+Parameters/CTI/*.sqlite-*
+Parameters/CTI/M1.2_observed_sector.csv
+Parameters/CTI/M7.2_observed_zone.csv
