@@ -19,12 +19,13 @@ pyyaml>=6.0            # lecture de config.yaml (clés API Shodan / NVD)
 tldextract>=5.0        # nom de campagne (suffixes publics : .co.uk, .co.ma…) — hors ligne
 
 # --- Production de données (Modules/D_Data) ---------------------------------
-pandas>=2.0            # D1, D2 : manipulation des CSV Exposia
-requests>=2.28         # D1 : appels HTTP (crt.sh, NVD, EPSS, ExploitDB)
-urllib3>=2.0           # D1 : stratégie de retry sur la session HTTP
-shodan>=1.31           # D1 : scan de vulnérabilités (optionnel à l'exécution :
+pandas>=2.0            # D1.1, D2 : manipulation des CSV Exposia
+requests>=2.28         # D1.1 : appels HTTP (crt.sh, NVD, EPSS, ExploitDB)
+urllib3>=2.0           # D1.1 : stratégie de retry sur la session HTTP
+shodan>=1.31           # D1.1 : scan de vulnérabilités (optionnel à l'exécution :
                        #      sans clé dans config.yaml, l'étape est ignorée)
-tqdm>=4.65             # D1 : barres de progression
+tqdm>=4.65             # D1.1 : barres de progression
+dnspython>=2.4         # D1.2 : requêtes DNS passives (SPF, DMARC, DKIM, MX)
 
 # --- Génération du rapport (Modules/R_Report) -------------------------------
 weasyprint>=60         # R1..R6 (+ page de garde) : HTML/CSS -> PDF
